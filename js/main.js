@@ -1,4 +1,4 @@
-/* CoolAir Care — v1.0.0 */
+/* CoolAir Care — v1.0.1 */
 (function () {
   // ---- WhatsApp config: change the number here (country code + number, digits only) ----
   var WA_NUMBER = "919820145678";

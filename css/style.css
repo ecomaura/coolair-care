@@ -1,4 +1,4 @@
-/* CoolAir Care — v1.0.0 */
+/* CoolAir Care — v1.0.1 */
 :root{
   --blue:#0A4DB5; --blue-d:#083c8f; --sky:#3AA0E8; --navy:#0B1B3A; --ink:#1B2A47; --muted:#5B6B86;
   --line:#E1E8F3; --tint:#F3F7FC; --white:#fff; --wa:#1FAF5A; --wa-d:#168a45;
@@ -269,3 +269,5 @@ a.contact-card:hover{border-color:var(--blue)}
 .chip-btn:hover{border-color:var(--blue);color:var(--blue)}
 .chip-btn.is-on{background:var(--blue);border-color:var(--blue);color:#fff}
 .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:1.6rem}
+.svc img{object-position:center 35%}
+.p-img img{object-position:center 25%}
